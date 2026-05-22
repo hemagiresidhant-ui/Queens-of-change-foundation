@@ -445,12 +445,21 @@ footer{
         align-items: center;
         flex-wrap: wrap;
     }
-
+    
+    .brand {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        max-width: 80%;
+    }
+    
     .menu-toggle {
         display: block; /* Shows hamburger on mobile */
         font-size: 32px;
         color: white;
         cursor: pointer;
+        white-space:nowrap;
     }
 
     .nav-links {
@@ -460,6 +469,7 @@ footer{
         text-align: center;
         margin-top: 20px;
         gap: 15px;
+        order:3;
     }
 
     /* When mobile menu is opened (.active class is added via JS) */
@@ -643,5 +653,3 @@ footer{
         font-size: 14px;
     }
 }
-
-
